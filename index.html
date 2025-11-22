@@ -1,0 +1,76 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/l55</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://cdn.discordapp.com/attachments/1395330784314916885/1441837388967055592/IMG_7671.jpg?ex=69233f35&is=6921edb5&hm=23fec68d6fb38cc0e523b7518cd64fa385bcb697e6c257924da9808a0e381264&') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #000000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #000000; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #000000; 
+            text-shadow: 0px 0px 8px #000000, 0px 0px 15px #000000, 0px 0px 25px #000000; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #000000; 
+            text-shadow: 0px 0px 8px #000000, 0px 0px 15px #000000, 0px 0px 25px #000000; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1395330784314916885/1441836937328591010/IMG_7670.jpg?ex=69233ec9&is=6921ed49&hm=0e3a00587498dc08500f64921c1e8e5d677f002d004190521da8da4adc4ef346&" alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source src="aa.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+     <div class="text"> تغثوني والله لا اضرب سيرفركم ديدوس</div>
+    <div class="info" id="ip-info">
+        <strong> فحلولك list: <span id="ip"></span></strong><br>
+        <span><strong>l55 </strong> <span id="فحلولك list"></span></span><br>
+        <span><strong>الشمري</strong> <span id="العنزي"></span></span><br>
+        <span><strong>العنزي</strong> <span id="الشمري"></span></span><br>
+        <span><strong>x الحب</strong> <span id="ابو جيزن"></span></span><br>
+        <span><strong> فحول الاداره l55 قروب </strong> <span id="جربو تبندونا والله لا اغثكم"></span></span><br>
+        <span><strong>اداره ماغولين مشتكي على واحد يسبني ما سوله شي</strong> <span id="يلا اونر حمار كل الاداره سبايك "></span></span>
+    </div>
+    <div class="text"> بس يا حب فديتكم يا المواطنين : discord.gg/l55</div>
+
+    <script>
+         fetch('')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
